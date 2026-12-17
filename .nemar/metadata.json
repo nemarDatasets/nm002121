@@ -1,0 +1,61 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Unknown": {}
+  },
+  "title": "M_Robot",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002121",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002121",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.17632/7rydn8vpnd",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "sizes": [
+    "1.12 GB (50 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "EEG recordings collected during human interaction with a robot (dataset title: M_Robot). The data are stored in BIDS format (EEG in EDF files with accompanying JSON and TSV sidecar files). This dataset is a BIDS-formatted version of the deposit originally published on Mendeley Data (DOI: 10.17632/7rydn8vpnd, 2025). Details on participants, task design and acquisition parameters are not given in the available source metadata; see the original Mendeley Data deposit for further information.",
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Robotics",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Man-Machine Systems",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Human-Robot Interaction"
+    }
+  ],
+  "source_hash": "6693b6e2f04f2012ba895c06fe85ee6e68fabd13b0e3e78aff9e4be21b055d8c"
+}
