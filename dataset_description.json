@@ -1,0 +1,16 @@
+{
+  "Name": "M_Robot",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Unknown"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://data.mendeley.com/datasets/7rydn8vpnd",
+      "Version": "10.17632/7rydn8vpnd"
+    }
+  ],
+  "Version": "1.0.0"
+}

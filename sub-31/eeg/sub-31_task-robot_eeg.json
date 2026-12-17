@@ -1,0 +1,7 @@
+{
+  "SamplingFrequency": 128.0,
+  "TaskName": "robot",
+  "EEGReference": "n/a",
+  "PowerLineFrequency": "n/a",
+  "SoftwareFilters": "n/a"
+}
