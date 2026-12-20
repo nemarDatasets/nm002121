@@ -1,17 +1,48 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
-  "authors": {
-    "Unknown": {}
-  },
-  "title": "M_Robot",
+  "pipeline_stage": "enriched",
+  "title": "M_Robot: EEG recordings of robotic vs. human face processing (Mendeley 7rydn8vpnd)",
+  "description": "This dataset contains EEG recordings from 48 participants performing a task in which robotic and human faces were presented, to examine whether robotic faces are processed like human faces. Data were recorded at 128 Hz with 114 or 116 channels per recording, for a total of about 11.3 hours, and are organized in BIDS format. The dataset accompanies a Brain Sciences article on robotic face processing and is derived from a Mendeley Data deposit.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
-  "resource_type_general": "Dataset",
-  "modalities": [
-    "eeg"
+  "authors": {
+    "Unknown": {},
+    "Pérez-Arenas, Xaviera": {},
+    "Rivera-Rei, Álvaro A.": {
+      "orcid": "0000-0002-3674-7291",
+      "affiliations": [
+        {
+          "name": "Center for Social and Cognitive Neuroscience, School of Psychology, Universidad Adolfo Ibáñez, Diagonal Las Torres 2640, Peñalolén 80305, Chile"
+        }
+      ]
+    },
+    "Huepe, David": {},
+    "Soto, Vicente": {
+      "orcid": "0000-0003-3494-4213",
+      "affiliations": [
+        {
+          "name": "Center for Social and Cognitive Neuroscience, School of Psychology, Universidad Adolfo Ibáñez, Diagonal Las Torres 2640, Peñalolén 80305, Chile"
+        }
+      ]
+    }
+  },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "face processing"
+    },
+    {
+      "term": "robots"
+    },
+    {
+      "term": "human-robot interaction"
+    },
+    {
+      "term": "face perception"
+    }
   ],
-  "resource_type_specific": "EEG Dataset",
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/nm002121",
@@ -27,7 +58,17 @@
       "identifier": "10.17632/7rydn8vpnd",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/brainsci16010009",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
+  "modalities": [
+    "eeg"
   ],
   "sizes": [
     "1.12 GB (50 files)"
@@ -39,23 +80,5 @@
     ".md",
     ".tsv"
   ],
-  "description": "EEG recordings collected during human interaction with a robot (dataset title: M_Robot). The data are stored in BIDS format (EEG in EDF files with accompanying JSON and TSV sidecar files). This dataset is a BIDS-formatted version of the deposit originally published on Mendeley Data (DOI: 10.17632/7rydn8vpnd, 2025). Details on participants, task design and acquisition parameters are not given in the available source metadata; see the original Mendeley Data deposit for further information.",
-  "keywords": [
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Robotics",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Man-Machine Systems",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Human-Robot Interaction"
-    }
-  ],
-  "source_hash": "6693b6e2f04f2012ba895c06fe85ee6e68fabd13b0e3e78aff9e4be21b055d8c"
+  "source_hash": "a1373cbcd9ef916701da9c2cdbc6c410a630755800479c6c10f5304215cb994b"
 }
