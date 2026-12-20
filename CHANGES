@@ -1,3 +1,5 @@
+1.0.2	2026-12-20
+  - Removed stale Unknown placeholder from .nemar/metadata.json authors, populated channel counts in *_eeg.json sidecars, expanded README Directory layout and DataCite vs. article author-count note, and bumped Version to 1.0.2.
 1.0.1	2026-12-20
   - Corrected dataset authors, ethics approval, source dataset metadata, references, acknowledgment, and dataset version.
   - Disambiguated the dataset name and synchronized the README with verified recording counts, duration, sampling rate, and channel-count distribution.

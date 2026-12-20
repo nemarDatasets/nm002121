@@ -8,7 +8,7 @@ Source: [Mendeley Data, 10.17632/7rydn8vpnd](https://doi.org/10.17632/7rydn8vpnd
 
 ## Citation and ethics
 
-Please cite Pérez-Arenas, Xaviera; Rivera-Rei, Álvaro A.; Huepe, David; and Soto, Vicente (2026), *Brain Sciences*, [doi:10.3390/brainsci16010009](https://doi.org/10.3390/brainsci16010009), [PMC12838787](https://pmc.ncbi.nlm.nih.gov/articles/PMC12838787/), and the Mendeley Data dataset above.
+Please cite Pérez-Arenas, Xaviera; Rivera-Rei, Álvaro A.; Huepe, David; and Soto, Vicente (2026), *Brain Sciences*, [doi:10.3390/brainsci16010009](https://doi.org/10.3390/brainsci16010009), [PMC12838787](https://pmc.ncbi.nlm.nih.gov/articles/PMC12838787/), and the Mendeley Data dataset above. (`Authors` in `dataset_description.json` includes all four paper co-authors from `doi:10.3390/brainsci16010009`, whereas DataCite's Mendeley Data record `10.17632/7rydn8vpnd` lists only two creators: `Angélica, Xaviera` and `Soto, Vicente`.)
 
 The approval of all ethical and experimental procedures and protocols was granted by the Adolfo Ibáñez University Ethical Committee (N°13/2022) on 9 May 2022 and was conducted in accordance with Chilean national regulations and institutional requirements. Informed consent was obtained from all subjects involved in the study.
 
@@ -23,6 +23,16 @@ dataset_description.json
 participants.tsv
 participants.json
 CHANGES
-derivatives/neuralreport/
+derivatives/
+  neuralreport/
+    README.md
+    dataset_description.json
+    report.html
+    summary.json
 sub-01/ ... sub-48/
+  eeg/
+    sub-XX_task-robot_eeg.edf
+    sub-XX_task-robot_eeg.json
+    sub-XX_task-robot_channels.tsv
+    sub-XX_task-robot_events.tsv
 ```
