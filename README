@@ -1,6 +1,28 @@
-# M_Robot
+# M_Robot: EEG recordings of robotic vs. human face processing (Mendeley 7rydn8vpnd)
 
-Source https://data.mendeley.com/datasets/7rydn8vpnd
-DOI 10.17632/7rydn8vpnd
+## Overview
 
-EEG recordings of robot interaction.
+This BIDS dataset contains 48 participants (`sub-01` through `sub-48`), 0 sessions, and 48 EDF EEG recordings for `task-robot`. The recordings have a total duration of exactly 11.299167 hours, a sampling rate of 128 Hz, and two per-recording channel counts: 114 channels in 4 recordings and 116 channels in 44 recordings.
+
+Source: [Mendeley Data, 10.17632/7rydn8vpnd](https://doi.org/10.17632/7rydn8vpnd)
+
+## Citation and ethics
+
+Please cite Pérez-Arenas, Xaviera; Rivera-Rei, Álvaro A.; Huepe, David; and Soto, Vicente (2026), *Brain Sciences*, [doi:10.3390/brainsci16010009](https://doi.org/10.3390/brainsci16010009), [PMC12838787](https://pmc.ncbi.nlm.nih.gov/articles/PMC12838787/), and the Mendeley Data dataset above.
+
+The approval of all ethical and experimental procedures and protocols was granted by the Adolfo Ibáñez University Ethical Committee (N°13/2022) on 9 May 2022 and was conducted in accordance with Chilean national regulations and institutional requirements. Informed consent was obtained from all subjects involved in the study.
+
+License: [CC-BY-4.0](https://creativecommons.org/licenses/by/4.0/).
+
+## Directory layout
+
+```text
+README
+LICENSE
+dataset_description.json
+participants.tsv
+participants.json
+CHANGES
+derivatives/neuralreport/
+sub-01/ ... sub-48/
+```

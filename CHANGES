@@ -1,2 +1,6 @@
-1.0.0 2026-12-17
-  - Initial NEMAR BIDS conversion via prb-s11.
+1.0.1	2026-12-20
+  - Corrected dataset authors, ethics approval, source dataset metadata, references, acknowledgment, and dataset version.
+  - Disambiguated the dataset name and synchronized the README with verified recording counts, duration, sampling rate, and channel-count distribution.
+  - Replaced the worker-specific conversion note with neutral provenance language.
+1.0.0	2026-12-17
+  - Initial BIDS conversion from Mendeley Data 10.17632/7rydn8vpnd.

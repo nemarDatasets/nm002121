@@ -1,16 +1,29 @@
 {
-  "Name": "M_Robot",
+  "Name": "M_Robot: EEG recordings of robotic vs. human face processing (Mendeley 7rydn8vpnd)",
   "BIDSVersion": "1.9.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Unknown"
+    "Pérez-Arenas, Xaviera",
+    "Rivera-Rei, Álvaro A.",
+    "Huepe, David",
+    "Soto, Vicente"
+  ],
+  "EthicsApprovals": [
+    "The approval of all ethical and experimental procedures and protocols was granted by the Adolfo Ibáñez University Ethical Committee (N°13/2022) on 9 May 2022 and was conducted in accordance with Chilean national regulations and institutional requirements. Informed consent was obtained from all subjects involved in the study (Pérez-Arenas et al., 2026, Brain Sciences, doi:10.3390/brainsci16010009)."
   ],
   "SourceDatasets": [
     {
+      "DOI": "10.17632/7rydn8vpnd",
       "URL": "https://data.mendeley.com/datasets/7rydn8vpnd",
-      "Version": "10.17632/7rydn8vpnd"
+      "Version": "1"
     }
   ],
-  "Version": "1.0.0"
+  "ReferencesAndLinks": [
+    "https://data.mendeley.com/datasets/7rydn8vpnd",
+    "https://doi.org/10.17632/7rydn8vpnd",
+    "https://doi.org/10.3390/brainsci16010009"
+  ],
+  "HowToAcknowledge": "Please cite Pérez-Arenas et al. (2026), Brain Sciences, doi:10.3390/brainsci16010009, and the Mendeley Data dataset, doi:10.17632/7rydn8vpnd.",
+  "Version": "1.0.1"
 }
