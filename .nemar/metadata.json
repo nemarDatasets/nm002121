@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "M_Robot (Pérez-Arenas et al., 2026)",
-  "description": "EEG recordings from 48 participants collected for a study of how robotic faces are processed compared with human faces. Data were recorded with a 32-channel Emotiv system at 128 Hz and stored as EDF files, totaling about 11.3 hours. The dataset is a BIDS conversion of a Mendeley Data deposit and accompanies a Brain Sciences article.",
+  "description": "EEG recordings from 48 participants performing a robot face processing task, collected with a 32-channel Emotiv system at 128 Hz. The dataset accompanies a study examining whether robotic faces are processed like human faces. It is distributed in BIDS format as EDF files with channel metadata and Emotiv telemetry channels.",
+  "methods_description": "Recordings were acquired with a 32-channel scalp EEG Emotiv headset at 128 Hz, with additional MISC channels for telemetry, contact quality and markers. Total recording duration is about 11.3 hours across 48 participants. Events files contain only headers because no discrete events were included in the source conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -27,19 +28,25 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "robot face processing"
+      "term": "face processing"
     },
     {
-      "term": "face perception"
-    },
-    {
-      "term": "human-robot interaction"
+      "term": "Autonomous Robots",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000098402"
     },
     {
       "term": "Emotiv"
+    },
+    {
+      "term": "social perception"
     }
   ],
   "related_identifiers": [
@@ -79,6 +86,5 @@
     ".md",
     ".tsv"
   ],
-  "methods_description": "Recordings were acquired with a 32-channel scalp EEG Emotiv headset at 128 Hz, with additional MISC channels carrying telemetry, contact-quality and marker data. Each of the 48 participants completed one robot task recording. The events files contain only headers because no discrete event rows were included in the source conversion.",
-  "source_hash": "14dec9c578bf2aa81eb495b68838b870d8d3d8ea4ad9efa640ea18a49cb8c9f6"
+  "source_hash": "04664bf51036d066d8963577612a60d4c352d7587a77ef9e68f6b9f1b91b3043"
 }
