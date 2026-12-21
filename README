@@ -1,8 +1,10 @@
-# M_Robot: EEG recordings of robotic vs. human face processing (Mendeley 7rydn8vpnd)
+# M_Robot (Pérez-Arenas et al., 2026)
 
 ## Overview
 
-This BIDS dataset contains 48 participants (`sub-01` through `sub-48`), 0 sessions, and 48 EDF EEG recordings for `task-robot`. The recordings have a total duration of exactly 11.299167 hours, a sampling rate of 128 Hz, and two per-recording channel counts: 114 channels in 4 recordings and 116 channels in 44 recordings.
+This BIDS dataset contains 48 participants (`sub-01` through `sub-48`), 0 sessions, and 48 EDF EEG recordings for `task-robot`. The recordings have a total duration of exactly 11.299167 hours, a sampling rate of 128 Hz, and two per-recording channel counts: 114 channels in 4 recordings (`32` scalp `EEG` + `82` `MISC` Emotiv telemetry/contact-quality/marker channels) and 116 channels in 44 recordings (`32` scalp `EEG` + `84` `MISC` Emotiv telemetry/contact-quality/marker channels).
+
+All 48 `*_events.tsv` files contain only the header row (`onset`, `duration`, `trial_type`) because no discrete event rows were included in the source EDF/BIDS conversion.
 
 Source: [Mendeley Data, 10.17632/7rydn8vpnd](https://doi.org/10.17632/7rydn8vpnd)
 

@@ -4,10 +4,10 @@
   "EEGReference": "n/a",
   "PowerLineFrequency": "n/a",
   "SoftwareFilters": "n/a",
-  "EEGChannelCount": 114,
+  "EEGChannelCount": 32,
   "EOGChannelCount": 0,
   "ECGChannelCount": 0,
   "EMGChannelCount": 0,
-  "MiscChannelCount": 0,
+  "MiscChannelCount": 82,
   "TriggerChannelCount": 0
 }

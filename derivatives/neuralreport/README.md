@@ -1,6 +1,6 @@
 # NeuralReport Quality Control & Feasibility Report
 
-Automated signal quality and feasibility summary for `M_Robot`.
+Automated signal quality and feasibility summary for `M_Robot (Pérez-Arenas et al., 2026)`.
 
 - **QC Status**: PASSED
 - **Modality**: EEG

@@ -2,7 +2,7 @@
   "qc_passed": true,
   "generated_at": "2026-12-17T08:19:30+00:00",
   "dataset_id": "10.17632_7rydn8vpnd_91",
-  "dataset_title": "M_Robot",
+  "dataset_title": "M_Robot (Pérez-Arenas et al., 2026)",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
   "tier": "light",
