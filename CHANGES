@@ -1,3 +1,6 @@
+1.0.4	2026-12-21
+  - Removed internal SLURM fields from derivatives/neuralreport/summary.json.
+
 1.0.3	2026-12-21
   - Updated dataset Name, README H1, and derivatives/neuralreport title to 'M_Robot (Pérez-Arenas et al., 2026)', reclassified the 82/84 Emotiv telemetry/contact-quality/marker channels in *_channels.tsv and *_eeg.json as MISC alongside the 32 scalp EEG channels, and documented the header-only *_events.tsv files in README.
 
