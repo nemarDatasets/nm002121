@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "M_Robot (Pérez-Arenas et al., 2026)",
-  "description": "EEG recordings from 48 participants performing a robot face processing task, collected with a 32-channel Emotiv system at 128 Hz. The dataset accompanies a study examining whether robotic faces are processed like human faces. It is distributed in BIDS format as EDF files with channel metadata and Emotiv telemetry channels.",
-  "methods_description": "Recordings were acquired with a 32-channel scalp EEG Emotiv headset at 128 Hz, with additional MISC channels for telemetry, contact quality and markers. Total recording duration is about 11.3 hours across 48 participants. Events files contain only headers because no discrete events were included in the source conversion.",
+  "description": "EEG recordings from 48 participants performing a robot face processing task, recorded with a 32-channel Emotiv system at 128 Hz. The dataset accompanies a study examining whether robotic faces are processed like human faces. It is provided in BIDS format as EDF files with Emotiv telemetry and contact-quality channels (about 11.3 hours in total).",
+  "methods_description": "Continuous EEG was recorded with an Emotiv headset (32 scalp EEG channels plus MISC telemetry, contact-quality and marker channels) at 128 Hz. Recordings were stored as EDF and converted to BIDS; event files contain only headers because no discrete events were included in the source conversion.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,13 +28,10 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
-      "term": "face processing"
+      "term": "face perception"
     },
     {
       "term": "Autonomous Robots",
@@ -43,10 +40,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D000098402"
     },
     {
-      "term": "Emotiv"
+      "term": "human-robot interaction"
     },
     {
-      "term": "social perception"
+      "term": "Emotiv"
     }
   ],
   "related_identifiers": [
@@ -86,5 +83,5 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "04664bf51036d066d8963577612a60d4c352d7587a77ef9e68f6b9f1b91b3043"
+  "source_hash": "bfe4e6a9818318f656ede2e114dca7e1f0ed5825c8fc30cc944c6eb263e18fd2"
 }
