@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "M_Robot: EEG recordings of robotic vs. human face processing (Mendeley 7rydn8vpnd)",
-  "description": "This dataset contains EEG recordings from 48 participants performing a task in which they viewed robotic and human faces. It was collected to examine whether robotic faces are processed like human faces. Data are provided in BIDS format as EDF files sampled at 128 Hz, with channel and event information.",
+  "title": "M_Robot (Pérez-Arenas et al., 2026)",
+  "description": "EEG recordings from 48 participants collected for a study of how robotic faces are processed compared with human faces. Data were recorded with a 32-channel Emotiv system at 128 Hz and stored as EDF files, totaling about 11.3 hours. The dataset is a BIDS conversion of a Mendeley Data deposit and accompanies a Brain Sciences article.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,16 +30,16 @@
       "term": "EEG"
     },
     {
-      "term": "face processing"
+      "term": "robot face processing"
     },
     {
-      "term": "robot faces"
+      "term": "face perception"
     },
     {
       "term": "human-robot interaction"
     },
     {
-      "term": "face perception"
+      "term": "Emotiv"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,6 @@
     ".md",
     ".tsv"
   ],
-  "source_hash": "6729896ec58771ae1962fbbc6001ff6062bd7e681fb50fd060feec70416c3058"
+  "methods_description": "Recordings were acquired with a 32-channel scalp EEG Emotiv headset at 128 Hz, with additional MISC channels carrying telemetry, contact-quality and marker data. Each of the 48 participants completed one robot task recording. The events files contain only headers because no discrete event rows were included in the source conversion.",
+  "source_hash": "14dec9c578bf2aa81eb495b68838b870d8d3d8ea4ad9efa640ea18a49cb8c9f6"
 }
