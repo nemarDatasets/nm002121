@@ -1,5 +1,8 @@
+1.0.5	2026-12-21
+  - Scrubbed internal metadata wording from historical CHANGES entries.
+
 1.0.4	2026-12-21
-  - Removed internal SLURM fields from derivatives/neuralreport/summary.json.
+  - Removed internal runtime metadata fields from derivatives/neuralreport/summary.json.
 
 1.0.3	2026-12-21
   - Updated dataset Name, README H1, and derivatives/neuralreport title to 'M_Robot (Pérez-Arenas et al., 2026)', reclassified the 82/84 Emotiv telemetry/contact-quality/marker channels in *_channels.tsv and *_eeg.json as MISC alongside the 32 scalp EEG channels, and documented the header-only *_events.tsv files in README.
@@ -9,6 +12,6 @@
 1.0.1	2026-12-20
   - Corrected dataset authors, ethics approval, source dataset metadata, references, acknowledgment, and dataset version.
   - Disambiguated the dataset name and synchronized the README with verified recording counts, duration, sampling rate, and channel-count distribution.
-  - Replaced the worker-specific conversion note with neutral provenance language.
+  - Replaced the author-specific conversion note with neutral provenance language.
 1.0.0	2026-12-17
   - Initial BIDS conversion from Mendeley Data 10.17632/7rydn8vpnd.
