@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "M_Robot (Pérez-Arenas et al., 2026)",
-  "description": "EEG recordings from 48 participants performing an emotional face categorization and evaluation task that contrasted human and robotic faces in a 2 x 2 design (agent type x happy/neutral expression). Participants rated likability and perceived emotional valence for each of 120 face images. Data were acquired with a wireless 32-channel Emotiv EPOC FLEX system and are organized in BIDS format, with Emotiv marker telemetry embedded in the EDF files.",
-  "methods_description": "Participants completed robot-attitude questionnaires (including the Spanish NARS), then viewed 120 colour face images (Chicago Face Dataset humans and SimaRobot robot images) in two blocks after a practice session. Each trial presented a fixation cross, a 2000 ms face, and two visual analog scales for likability and emotional valence. EEG was recorded with an Emotiv EPOC FLEX 32-channel gel system in EmotivPRO, digitized at 2048 Hz and down-sampled to 128 Hz.",
+  "description": "EEG recordings from 48 participants performing an emotional face categorization and evaluation task that contrasted human and robotic faces in a 2 x 2 design (agent type x happy/neutral expression). Participants rated the likability and emotional valence of 120 face images after completing robot-attitude questionnaires. Data were acquired with a wireless 32-channel Emotiv EPOC FLEX system, and the Emotiv marker telemetry channels are embedded in each EDF file.",
+  "methods_description": "Participants completed robot-attitude questionnaires (including the Spanish NARS), then viewed 120 color faces (Chicago Face Dataset humans and SimaRobot robot images) across two blocks. Each trial showed a fixation cross, then the face for 2000 ms, then two visual analog scales for likability and valence. EEG was recorded with an Emotiv EPOC FLEX 32-channel gel system in EmotivPRO, digitized at 2048 Hz and down-sampled to 128 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +31,10 @@
       "term": "EEG"
     },
     {
-      "term": "face perception"
+      "term": "human-robot interaction"
     },
     {
-      "term": "human-robot interaction"
+      "term": "face perception"
     },
     {
       "term": "emotional expression"
@@ -84,5 +84,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "410cc41b956308386d571d25b2e946b3a3494e8cbed3cfec5bc83078487e1072"
+  "source_hash": "0ccf03e5c3055370ce34a87fda85670b76e33bca34114f92c92f90963667328b"
 }
