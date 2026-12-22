@@ -25,5 +25,6 @@
     "https://doi.org/10.3390/brainsci16010009"
   ],
   "HowToAcknowledge": "Please cite Pérez-Arenas et al. (2026), Brain Sciences, doi:10.3390/brainsci16010009, and the Mendeley Data dataset, doi:10.17632/7rydn8vpnd.",
-  "Version": "1.0.7"
+  "Version": "1.0.7",
+  "DatasetDOI": "10.82901/nemar.nm002121"
 }
