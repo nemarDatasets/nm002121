@@ -1,3 +1,5 @@
+1.0.8	2026-12-26
+  - Added a Source section to the README citing the Mendeley Data dataset by URL and DOI, and added .gitattributes so derivatives/neuralreport/** stays in regular Git.
 1.0.7	2026-12-22
   - Corrected the README channel/montage distribution: `sub-01`–`sub-02` use the `FCz, FC3, FC4, FT7, FT8, CPz, CP3, CP4, TP7, TP8, PO7, PO8` subset and the other 46 recordings use the `FC1, FC2, FC5, FC6, FT9, FT10, CP1, CP2, CP5, CP6, PO9, PO10` subset; clarified that 114 versus 116 channels is strictly the presence or omission of `OR_TIME_STAMP_s` and `OR_TIME_STAMP_ms`.
 

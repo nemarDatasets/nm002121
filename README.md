@@ -24,7 +24,9 @@ All recordings contain 32 scalp EEG channels plus Emotiv MISC telemetry, contact
 
 The four recordings with 114 channels (`sub-05`, `sub-08`, `sub-12`, and `sub-14`) omit `OR_TIME_STAMP_s` and `OR_TIME_STAMP_ms`, giving 18 non-electrode telemetry channels + 32 EEG + 32 `CQ_*` + 32 `EQ_*` = 114. Independently of that telemetry difference, the other 46 recordings—42 of the 116-channel recordings (`sub-03`, `sub-04`, `sub-06`, `sub-07`, `sub-09`–`sub-11`, `sub-13`, and `sub-15`–`sub-48`) plus all four 114-channel recordings—use the alternate 12-electrode scalp montage `FC1, FC2, FC5, FC6, FT9, FT10, CP1, CP2, CP5, CP6, PO9, PO10`, matching Section 2.4 of the paper. Their matching contact-quality channels are named `CQ_OVERALL` in `sub-03`–`sub-21` and `CQ_Overall` in `sub-22`–`sub-48`.
 
-Source: [Mendeley Data, 10.17632/7rydn8vpnd](https://doi.org/10.17632/7rydn8vpnd)
+## Source
+
+This dataset was converted from Mendeley Data v1 (DOI [10.17632/7rydn8vpnd](https://doi.org/10.17632/7rydn8vpnd); URL https://data.mendeley.com/datasets/7rydn8vpnd).
 
 ## Citation and ethics
 
