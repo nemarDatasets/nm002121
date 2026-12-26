@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "M_Robot (Pérez-Arenas et al., 2026)",
-  "description": "EEG recordings from 48 participants performing an emotional face categorization and evaluation task with human and robotic faces. The task used a 2 x 2 design crossing agent type (human, robot) with emotional expression (happy, neutral). Participants also completed robot-attitude questionnaires and rated each face for likability and emotional valence. Data were recorded with a wireless 32-channel Emotiv EPOC FLEX system.",
-  "methods_description": "Participants viewed 120 color face images (60 human faces from the Chicago Face Dataset, 60 SimaRobot robot faces) across two blocks after a practice session. Each trial consisted of a fixation cross, a 2000 ms face presentation, and two visual analog scale ratings (likability and valence). EEG was recorded with an Emotiv EPOC FLEX 32-channel gel-based system in EmotivPRO, digitized at 2048 Hz and down-sampled to 128 Hz.",
+  "description": "This dataset contains EEG recordings from 48 participants performing an emotional face categorization and evaluation task with human and robotic faces. The design crossed agent type (human, robot) with emotional expression (happy, neutral). After each face, participants rated likability and emotional valence on visual analog scales. Data were recorded with a wireless 32-channel Emotiv EPOC FLEX system and converted to BIDS from a Mendeley Data release.",
+  "methods_description": "Participants completed robot-attitude questionnaires (including the Spanish NARS), then viewed 120 color face images (60 human faces from the Chicago Face Dataset and 60 SimaRobot robot faces) across two blocks. Each trial had a fixation cross, a 2000 ms face presentation, and likability and valence ratings on 1-10 visual analog scales. EEG was recorded with an Emotiv EPOC FLEX 32-channel gel system in EmotivPRO, digitized at 2048 Hz and down-sampled to 128 Hz.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,19 +31,21 @@
       "term": "EEG"
     },
     {
-      "term": "face processing"
-    },
-    {
-      "term": "social robots"
-    },
-    {
-      "term": "emotional expression"
+      "term": "face perception"
     },
     {
       "term": "human-robot interaction"
     },
     {
+      "term": "emotional expression"
+    },
+    {
       "term": "Emotiv EPOC FLEX"
+    },
+    {
+      "term": "Robotics",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012371"
     }
   ],
   "related_identifiers": [
@@ -84,5 +86,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "966b1b305526dfd5d0bed467f4399f28f1cfa9e6094bef9b61a778cb913e5915"
+  "source_hash": "25f4f42a329833081b68bebb475fb233943194ab180f9ef7bd9ebef44a4d6faf"
 }
